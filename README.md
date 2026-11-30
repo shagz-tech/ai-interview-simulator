@@ -2,7 +2,6 @@
 
 An AI-powered mock interview platform where students choose a role, answer interview questions (typed or spoken) and get a score with feedback.
 
-> **Status: work in progress.**
 
 ## Tech Stack
 
