@@ -31,7 +31,7 @@ export default function Home() {
             to improve your skills before the real interview.
           </p>
           <div className="hero-btns">
-            <Link to="/signup" className="btn">Start Interview →</Link>
+            <Link to="/interview" className="btn">Start Interview →</Link>
             <Link to="/#features" className="btn btn-outline">Explore Features</Link>
           </div>
         </div>
